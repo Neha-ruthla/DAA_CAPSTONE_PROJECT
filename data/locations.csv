@@ -1,0 +1,10 @@
+source,destination,distance
+Warehouse,A,4
+Warehouse,B,2
+A,B,1
+A,C,5
+B,C,8
+B,D,10
+C,D,2
+C,E,6
+D,E,3

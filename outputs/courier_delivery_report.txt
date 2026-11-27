@@ -1,0 +1,52 @@
+=======================================================
+          MINI-COURIER PLANNER
+             DELIVERY REPORT
+=======================================================
+Generated On: 27-11-2026 13:27:12
+
+1. GENERAL INFORMATION
+----------------------------------------
+Total Parcels: 10
+Selected Parcels: 10
+Vehicle Capacity: 50 kg
+Packed Weight: 35 kg
+Remaining Capacity: 15 kg
+Total Priority: 79
+
+2. SELECTED PARCEL DETAILS
+----------------------------------------
+P1 | Weight: 4 kg | Priority: 9 | Deadline: 12:00 | Destination: A
+P2 | Weight: 2 kg | Priority: 7 | Deadline: 11:00 | Destination: B
+P3 | Weight: 5 kg | Priority: 10 | Deadline: 14:00 | Destination: C
+P4 | Weight: 3 kg | Priority: 8 | Deadline: 13:00 | Destination: D
+P5 | Weight: 6 kg | Priority: 6 | Deadline: 16:00 | Destination: E
+P6 | Weight: 2 kg | Priority: 9 | Deadline: 10:00 | Destination: A
+P7 | Weight: 4 kg | Priority: 5 | Deadline: 15:00 | Destination: C
+P8 | Weight: 3 kg | Priority: 8 | Deadline: 12:30 | Destination: D
+P9 | Weight: 5 kg | Priority: 7 | Deadline: 17:00 | Destination: E
+P10 | Weight: 1 kg | Priority: 10 | Deadline: 09:00 | Destination: B
+
+3. SHORTEST DISTANCES
+----------------------------------------
+Warehouse: 0 km
+A: 3.0 km
+B: 2.0 km
+C: 8.0 km
+D: 10.0 km
+E: 13.0 km
+
+4. OPTIMIZED DELIVERY ROUTE
+----------------------------------------
+Warehouse -> B -> A -> C -> D -> E -> Warehouse
+Total Route Distance: 26.0 km
+
+5. ALGORITHMS USED
+----------------------------------------
+Merge Sort - Parcel prioritization
+0/1 Knapsack - Packing optimization
+Dijkstra - Shortest path calculation
+Nearest Neighbour - Route approximation
+
+=======================================================
+     DELIVERY PLANNING COMPLETED
+=======================================================

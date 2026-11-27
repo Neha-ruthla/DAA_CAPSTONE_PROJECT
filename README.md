@@ -1,4 +1,4 @@
-# 🚚 Mini Courier Planner
+# 🚚 RouteWise – A DAA-Based Intelligent Courier Planning and Optimization System(Title Of The Project)
 
 ## 1. Project Overview
 
@@ -77,10 +77,11 @@ The algorithm does not guarantee the globally optimal route.
 
 ## 6. Project Structure
 
-Mini-Courier-Planner/
+RouteWise/
 │
 ├── algorithms/
-│   ├── sorting.py
+│   ├── __init__.py
+│   ├── sorting.PY
 │   ├── knapsack.py
 │   ├── dijkstra.py
 │   └── nearest_neighbour.py
@@ -92,8 +93,12 @@ Mini-Courier-Planner/
 ├── outputs/
 │   ├── runtime_results.csv
 │   ├── courier_delivery_report.txt
-│   └── Runtime Graphs
+│   ├── merge_sort_runtime.png
+│   ├── knapsack_runtime.png
+│   ├── dijkstra_runtime.png
+│   └── nearest_neighbour_runtime.png
 │
+├── .gitignore
 ├── main.py
 ├── data_loader.py
 ├── performance.py
@@ -104,7 +109,6 @@ Mini-Courier-Planner/
 ├── test_algorithms.py
 ├── requirements.txt
 └── README.md
-
 ## 7. Installation and Setup
 
 ### Step 1: Install Python
